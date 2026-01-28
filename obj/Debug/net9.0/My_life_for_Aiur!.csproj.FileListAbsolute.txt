@@ -1,0 +1,14 @@
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\bin\Debug\net9.0\My_life_for_Aiur!.exe
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\bin\Debug\net9.0\My_life_for_Aiur!.deps.json
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\bin\Debug\net9.0\My_life_for_Aiur!.runtimeconfig.json
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\bin\Debug\net9.0\My_life_for_Aiur!.dll
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\bin\Debug\net9.0\My_life_for_Aiur!.pdb
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\obj\Debug\net9.0\My_life_for_Aiur!.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\obj\Debug\net9.0\My_life_for_Aiur!.AssemblyInfoInputs.cache
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\obj\Debug\net9.0\My_life_for_Aiur!.AssemblyInfo.cs
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\obj\Debug\net9.0\My_life_for_Aiur!.csproj.CoreCompileInputs.cache
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\obj\Debug\net9.0\My_life_for_Aiur!.dll
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\obj\Debug\net9.0\refint\My_life_for_Aiur!.dll
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\obj\Debug\net9.0\My_life_for_Aiur!.pdb
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\obj\Debug\net9.0\My_life_for_Aiur!.genruntimeconfig.cache
+C:\Users\gongh\OneDrive\바탕 화면\Repo\[Commited]\My_life_for_Aiur!\obj\Debug\net9.0\ref\My_life_for_Aiur!.dll
